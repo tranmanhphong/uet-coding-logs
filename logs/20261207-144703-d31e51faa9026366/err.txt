@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-ug_sdkqm\main.py", line 2, in <module>
+    ketqua=[x[0],x[-1],x['::-1']]
+                       ~^^^^^^^^
+TypeError: tuple indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-1d88nm4m\main.py", line 2, in <module>
+    ketqua=[x[0],x[-1],x['::-1']]
+                       ~^^^^^^^^
+TypeError: tuple indices must be integers or slices, not str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-dlt8pg9p\main.py", line 2, in <module>
+    ketqua=[x[0],x[-1],x['::-1']]
+                       ~^^^^^^^^
+TypeError: tuple indices must be integers or slices, not str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-fq5eny7_\main.py", line 2, in <module>
+    ketqua=[x[0],x[-1],x['::-1']]
+                       ~^^^^^^^^
+TypeError: tuple indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-itn3wie0\main.py", line 1, in <module>
+    x= tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'

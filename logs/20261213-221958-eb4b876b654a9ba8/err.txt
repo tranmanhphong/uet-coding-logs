@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-gveuzjue\main.py", line 5
+    namsinh = int(sinhnhat.split(-)[2])
+                                  ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-3pt3_fgd\main.py", line 5
+    namsinh = int(sinhnhat.split(-)[2])
+                                  ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qjz_xjt0\main.py", line 5
+    namsinh = int(sinhnhat.split(-)[2])
+                                  ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-zzt9fvxd\main.py", line 5
+    namsinh = int(sinhnhat.split(-)[2])
+                                  ^
+SyntaxError: invalid syntax

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-he3z_47f\main.py", line 6, in <module>
+    kq[keyx]=int(valuex)
+             ~~~^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-qib_u3pv\main.py", line 6, in <module>
+    kq[keyx]=int(valuex)
+             ~~~^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-k2moob_3\main.py", line 5, in <module>
+    keyx, valuex = a.split(':')
+    ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-iy8uus73\main.py", line 6, in <module>
+    kq[keyx]=int(valuex)
+             ~~~^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7ubxzi1n\main.py", line 6, in <module>
+    kq[keyx]=int(valuex)
+             ~~~^^^^^^^^
+ValueError: invalid literal for int() with base 10: ''

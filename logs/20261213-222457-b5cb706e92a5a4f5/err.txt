@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cr502x9o\main.py", line 8
+    print("Calculated age is negative",(,tuoi,)!,)
+                                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-0ys621cf\main.py", line 8
+    print("Calculated age is negative",(,tuoi,)!,)
+                                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-r480jf0b\main.py", line 8
+    print("Calculated age is negative",(,tuoi,)!,)
+                                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-13zqlojj\main.py", line 8
+    print("Calculated age is negative",(,tuoi,)!,)
+                                        ^
+SyntaxError: invalid syntax

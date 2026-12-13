@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-_gsqlswk\main.py", line 6, in <module>
+    kq.append(item)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-y_bl6krs\main.py", line 6, in <module>
+    kq.append(item)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-e6sgpd4t\main.py", line 6, in <module>
+    kq.append(item)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-nwkopl62\main.py", line 6, in <module>
+    kq.append(item)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-8qecpxmq\main.py", line 6, in <module>
+    kq.append(item)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?

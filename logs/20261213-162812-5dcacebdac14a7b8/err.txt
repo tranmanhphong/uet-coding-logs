@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-aw1gf7zy\main.py", line 8
+    if (x[i], x[j]) not in kq
+                             ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-yfpj0j5c\main.py", line 8
+    if (x[i], x[j]) not in kq
+                             ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-z76pshdh\main.py", line 8
+    if (x[i], x[j]) not in kq
+                             ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-y17188j6\main.py", line 8
+    if (x[i], x[j]) not in kq
+                             ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\HP\AppData\Local\Temp\py-run-1w1gwfqi\main.py", line 8
+    if (x[i], x[j]) not in kq
+                             ^
+SyntaxError: expected ':'

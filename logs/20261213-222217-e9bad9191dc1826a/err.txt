@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-z2e2jvsm\main.py", line 10, in <module>
+    kq[name]= ten
+       ^^^^
+NameError: name 'name' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-cyvaxorg\main.py", line 10, in <module>
+    kq[name]= ten
+       ^^^^
+NameError: name 'name' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-7cqhkenw\main.py", line 10, in <module>
+    kq[name]= ten
+       ^^^^
+NameError: name 'name' is not defined

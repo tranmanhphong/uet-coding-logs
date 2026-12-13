@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-det4xhsi\main.py", line 4, in <module>
+    if x[i-1]<x[i]<x[i+1]:
+                   ~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-8k7dgvk_\main.py", line 4, in <module>
+    if x[i-1]<x[i]<x[i+1]:
+                   ~^^^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-kp5rjhdn\main.py", line 4, in <module>
+    if x[i-1]<x[i]<x[i+1]:
+                   ~^^^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-nni1yime\main.py", line 4, in <module>
+    if x[i-1]<x[i]<x[i+1]:
+                   ~^^^^^
+IndexError: list index out of range

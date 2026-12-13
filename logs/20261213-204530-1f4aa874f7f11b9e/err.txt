@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-o13fbors\main.py", line 5, in <module>
+    if item%2==0:
+       ^^^^
+NameError: name 'item' is not defined. Did you mean: 'items'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-d1cngtyc\main.py", line 5, in <module>
+    if item%2==0:
+       ^^^^
+NameError: name 'item' is not defined. Did you mean: 'items'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-6qmemh2j\main.py", line 5, in <module>
+    if item%2==0:
+       ^^^^
+NameError: name 'item' is not defined. Did you mean: 'items'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-b9q67svk\main.py", line 5, in <module>
+    if item%2==0:
+       ^^^^
+NameError: name 'item' is not defined. Did you mean: 'items'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-rqw7zjo7\main.py", line 5, in <module>
+    if item%2==0:
+       ^^^^
+NameError: name 'item' is not defined. Did you mean: 'items'?

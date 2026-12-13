@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-p38in1p3\main.py", line 2, in <module>
+    y=int(input())
+ValueError: invalid literal for int() with base 10: '29-02-2004'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-wc3xd8b0\main.py", line 2, in <module>
+    y=int(input())
+ValueError: invalid literal for int() with base 10: '14-06-1946'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-67ydxc6v\main.py", line 2, in <module>
+    y=int(input())
+ValueError: invalid literal for int() with base 10: '19-08-2004'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Temp\py-run-s5djyylk\main.py", line 2, in <module>
+    y=int(input())
+ValueError: invalid literal for int() with base 10: '29-02-2028'
